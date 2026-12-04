@@ -1,5 +1,11 @@
-`Is Your Loneliness Putting Your Health At Risk? An Exploration of Health-Related Social Needs and Health Outcomes in the DMV Area`
+`*Is Your Loneliness Putting Your Health At Risk? An Exploration of Health-Related Social Needs and Health Outcomes in the DMV Area*`
 
 **Project Description**: In this project, the goal was to evaluate how some of the factors mentioned in the pyramid interact. More specifically, it was interesting to observe how shelter or property location, social networks, and health may positively influence one another, especially after experiencing a global pandemic.  
 
 `Research Question:`Does there exist a positive relationship between health-related social needs and health outcomes of adults in the DMV area? 
+
+'Dataset Information:' 
+*Dataset name:*  PLACES: Local Data for Better Health, County Data, 2025 release <br>
+*Dataset link:* [cdc.data.gov](https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb/data_preview)<br>
+*Download date* 11/29/2026 <br>
+*Download time* 3:50 PM EST
