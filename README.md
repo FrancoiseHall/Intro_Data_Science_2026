@@ -5,7 +5,10 @@
 `Research Question:`Does there exist a positive relationship between health-related social needs and health outcomes of adults in the DMV area? 
 
 'Dataset Information:' 
+
 *Dataset name:*  PLACES: Local Data for Better Health, County Data, 2025 release <br>
 *Dataset link:* [cdc.data.gov](https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb/data_preview)<br>
-*Download date* 11/29/2026 <br>
-*Download time* 3:50 PM EST
+*Download date:* 11/29/2026 <br>
+*Download time:* 3:50 PM EST
+
+*Source:* CDC UserSA (2026). PLACES: Local Data for Better Health, County Data, 2025 release (Version No.) [Data set]. Centers for Disease Control and Prevention. data.cdc.gov 
