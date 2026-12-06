@@ -41,6 +41,10 @@ In this project, the goal was to evaluate how some of the factors mentioned in t
  3. The highest positive correlations were between cardiovascular and respiratory health outcomes (stroke, COPD, asthma, high blood pressure, physical distress) and non-emotional health related social needs (housing insecurity, food insecurity, reliable transportation).
  4. Higher food insecurity prevalence has a linear relationship with stroke, COPD, high blood pressure & asthma prevalences.
 ## Repository Contents
+- Final Report
+- Jupyter notebook
+- Cleaned Dataset
+- Raw Dataset
 
 ## Project Contributors
 
