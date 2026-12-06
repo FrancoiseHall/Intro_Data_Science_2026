@@ -36,10 +36,10 @@ In this project, the goal was to evaluate how some of the factors mentioned in t
 
 ## Key Findings
 
-There exists a positive relationship between health-related social needs and health outcomes in the DMV area.
-    - Loneliness, lack of social and emotional support, food insecurity, and housing insecurity were the most prevalent health-related social needs in the DMV area between 2022-2023. 
-    - The highest positive correlations were between cardiovascular and respiratory health outcomes (stroke, COPD, asthma, high blood pressure, physical distress) and non-emotional health related social needs (housing insecurity, food insecurity, reliable transportation).
-    - Higher food insecurity prevalence has a linear relationship with stroke, COPD, high blood pressure & asthma prevalences.
+ 1. There exists a positive relationship between health-related social needs and health outcomes in the DMV area.
+ 2. Loneliness, lack of social and emotional support, food insecurity, and housing insecurity were the most prevalent health-related social needs in the DMV area between 2022-2023.
+ 3. The highest positive correlations were between cardiovascular and respiratory health outcomes (stroke, COPD, asthma, high blood pressure, physical distress) and non-emotional health related social needs (housing insecurity, food insecurity, reliable transportation).
+ 4. Higher food insecurity prevalence has a linear relationship with stroke, COPD, high blood pressure & asthma prevalences.
 ## Repository Contents
 
 ## Project Contributors
