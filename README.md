@@ -12,12 +12,12 @@
 - 229K rows
 - 22 columns
     - Year
-State Name
-County Name
-Health Measures (Problems)
-Prevalence %
-Health Categories (Problem Types)
-Adult Population Sizes
+    - State Name
+    - County Name
+    - Health Measures (Problems)
+    - Prevalence %
+    - Health Categories (Problem Types)
+    - Adult Population Sizes <br>
 *Download date:* 11/29/2026 <br>
 *Download time:* 3:50 PM EST
 
