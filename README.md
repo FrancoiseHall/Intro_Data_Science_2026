@@ -8,6 +8,16 @@
 
 *Dataset name:*  PLACES: Local Data for Better Health, County Data, 2025 release <br>
 *Dataset link:* [cdc.data.gov](https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb/data_preview)<br>
+*Description*: <br>
+- 229K rows
+- 22 columns
+    - Year
+State Name
+County Name
+Health Measures (Problems)
+Prevalence %
+Health Categories (Problem Types)
+Adult Population Sizes
 *Download date:* 11/29/2026 <br>
 *Download time:* 3:50 PM EST
 
